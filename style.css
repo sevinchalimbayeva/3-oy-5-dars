@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.background {
+    background-color: #343C56;
+}
+.container {
+  width: 85%;
+  margin: 0 auto;
+}
+.box {
+  display: flex;
+  background-color: red;
+  color: white;
+  font-weight: 200;
+  padding: 10px 20px;
+  border-radius: 50px;
+}
+.parent {
+  display: flex;
+  justify-content: space-between;
+  margin: 68px 0 41px 0;
+}
+.flexbox1 {
+  display: flex;
+  justify-content: space-between;
+}
+.flexbox1 img {
+  width: 400px;
+  height: 200px;
+}
+.FlexBox {
+  background: black;
+  color: white;
+  padding: 44px 0;
+  border-radius: 12px;
+  font-size: 22px;
+  font-weight: bold;
+  margin: 41px auto;
+  width: 264px;
+  text-align: center;
+}
+.card1 {
+  background-color: red;
+  width: 400px;
+  height: 200px;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 50px;
+}
+.cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.card {
+  background-color: greenyellow;
+  margin: 45px 50px;
+  padding: 28px 20px;
+  text-align: center;
+}
